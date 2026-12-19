@@ -37,7 +37,7 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
-![Uploading Screenshot 2026-12-19 133814.png…]()
+<img width="877" height="622" alt="Screenshot 2026-12-19 133814" src="https://github.com/user-attachments/assets/6c251d57-1da6-48a6-af66-3f1334e830a4" />
 
 
 ## RESULT:
